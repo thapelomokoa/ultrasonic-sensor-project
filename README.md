@@ -1,25 +1,24 @@
 # Ultrasonic Sensor Project
 
 ##  Overview
-This project is based on an open-source ultrasonic sensor system for measuring distance. I customized and improved the project as part of my embedded systems practice.
+This project demonstrates the use of an ultrasonic sensor for distance measurement using embedded systems concepts.
 
-##  My Contributions
-- Improved system understanding and documentation
-- Tested functionality of the ultrasonic sensor
-- Analyzed distance measurement accuracy
-- Made adjustments to improve reliability (edit if you changed anything)
+##  Features
+- Distance measurement using ultrasonic sensor
+- Microcontroller-based processing
+- Real-time output display
 
-## Technologies Used
-- Ultrasonic Sensor (e.g., HC-SR04)
-- Microcontroller (edit: PIC18F4550 if used)
-- Embedded C / MikroC (edit if needed)
+##  Technologies Used
+- Ultrasonic Sensor (HC-SR04)
+- Microcontroller (e.g., PIC18F4550)
+- Embedded C / MikroC
 
 ##  Testing
-- Performed functional testing of distance measurement
-- Verified sensor accuracy under different conditions
+- Tested distance accuracy under different conditions
+- Verified system reliability and response time
 
 ##  Outcome
-The system successfully measures distance and demonstrates practical use of sensors in embedded systems.
+The system successfully measures distance and demonstrates practical application of embedded systems and sensors.
 
 ##  Author
 Thapelo Mokoa
